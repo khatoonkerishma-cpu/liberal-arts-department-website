@@ -1,0 +1,220 @@
+{% extends "base.html" %}
+
+{% block title %}Activities{% endblock %}
+
+{% block meta_description %}
+Committees, clubs, workshops and flagship events – Department of Liberal Arts.
+{% endblock %}
+
+{% set breadcrumbs = [('Activities', none)] %}
+
+{% block content %}
+
+
+<div class="page-header">
+<div class="container liberati-header">
+
+<img 
+src="{{ url_for('static', filename='images/liberati_logo.png') }}"
+alt="Liberati Logo"
+class="liberati-logo">
+
+<h1>LIBERATI</h1>
+
+<p>
+<strong>Liberati</strong> is the Liberal Arts Association at CHRIST (Deemed to be University),
+Bannerghatta Road Campus. It promotes intellectual freedom, interdisciplinary dialogue,
+and social engagement through academic events, cultural activities and community initiatives.
+</p>
+
+</div>
+</div>
+
+
+
+<section class="section">
+<div class="container">
+
+<h2 class="section-heading">Department Committees and Clubs</h2>
+
+<p class="section-intro">
+The Department of Liberal Arts encourages active student participation through
+various committees and clubs that organize academic events, foster interdisciplinary
+collaboration and support creative initiatives within the department.
+</p>
+
+
+<div class="card-grid">
+
+<div class="card">
+<div class="card-icon">🎉</div>
+<h3>Events Committee</h3>
+<p>Organizes workshops, seminars and cultural festivals that promote interdisciplinary dialogue.</p>
+</div>
+
+<div class="card">
+<div class="card-icon">🤝</div>
+<h3>Guest Relations & Logistics</h3>
+<p>Coordinates invitations, hospitality and logistics for visiting scholars and guest speakers.</p>
+</div>
+
+<div class="card">
+<div class="card-icon">📑</div>
+<h3>Documentation Committee</h3>
+<p>Documents and archives department activities, research presentations and debates.</p>
+</div>
+
+<div class="card">
+<div class="card-icon">🎥</div>
+<h3>Media Committee</h3>
+<p>Promotes departmental initiatives through digital media, social platforms and press coverage.</p>
+</div>
+
+<div class="card">
+<div class="card-icon">💰</div>
+<h3>Finance & Sponsorship</h3>
+<p>Manages budgeting and partnerships to support conferences and student initiatives.</p>
+</div>
+
+<div class="card">
+<div class="card-icon">🎨</div>
+<h3>Art & Decor</h3>
+<p>Designs creative environments for exhibitions, conferences and themed academic events.</p>
+</div>
+
+<div class="card">
+<div class="card-icon">📰</div>
+<h3>ECHO Magazine</h3>
+<p>Publishes articles, creative writing and reflections by Liberal Arts students.</p>
+</div>
+
+<div class="card">
+<div class="card-icon">🌱</div>
+<h3>SDG Cell & Community Outreach</h3>
+<p>Coordinates sustainability projects and NGO collaborations aligned with social justice.</p>
+</div>
+
+<div class="card">
+<div class="card-icon">🎭</div>
+<h3>Performative Arts</h3>
+<p>Organizes theatre productions, debates and cultural events exploring literature and society.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+
+
+<section class="section section-alt">
+<div class="container">
+
+<h2 class="section-heading">Flagship Events</h2>
+
+<p class="section-intro">
+The Department of Liberal Arts hosts several major events each year that bring together
+students, scholars and practitioners for discussions, performances and interdisciplinary research exchange.
+</p>
+
+
+<div class="flagship-grid">
+
+<div class="flagship-card">
+
+<img src="{{ url_for('static', filename='images/indo_korea.jpg') }}" alt="Indo Korea Conference">
+
+<h3>INDO-KOREA INTERNATIONAL CONFERENCE</h3>
+
+<p>
+An international academic conference bringing together scholars from India
+and Korea to discuss global governance and interdisciplinary research.
+</p>
+
+</div>
+
+
+<div class="flagship-card">
+
+<img src="{{ url_for('static', filename='images/libernium.jpg') }}" alt="Libernium Festival">
+
+<h3>LIBERNIUM</h3>
+
+<p>
+The annual Liberal Arts festival celebrating debates, research presentations,
+literature and interdisciplinary dialogue.
+</p>
+
+</div>
+
+
+<div class="flagship-card">
+
+<img src="{{ url_for('static', filename='images/navarasa.jpg') }}" alt="Navarasa Festival">
+
+<h3>NAVARASA</h3>
+
+<p>
+A cultural and performative arts festival exploring theatre, literature
+and the nine emotional expressions of classical aesthetics.
+</p>
+
+</div>
+
+</div>
+
+</div>
+</section>
+
+
+
+<section class="section">
+<div class="container">
+
+<h2 class="section-heading">Upcoming Events</h2>
+
+{% if events %}
+
+<div class="events-grid">
+
+{% for event in events %}
+
+<article class="event-card">
+
+<img class="thumb"
+src="{{ event.image_url or 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&h=400&fit=crop' }}"
+alt="Event">
+
+<div class="body">
+
+<p class="date">
+{{ event.event_date.strftime('%d %b %Y') }}
+{% if event.event_time %} · {{ event.event_time }}{% endif %}
+{% if event.venue %} · {{ event.venue }}{% endif %}
+</p>
+
+<h3>{{ event.title }}</h3>
+
+<p>{{ event.description or '' }}</p>
+
+</div>
+
+</article>
+
+{% endfor %}
+
+</div>
+
+{% else %}
+
+<p class="section-intro">
+No upcoming events at the moment. Please check the Notices page for updates.
+</p>
+
+{% endif %}
+
+</div>
+</section>
+
+
+{% endblock %}

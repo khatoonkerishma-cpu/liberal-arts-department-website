@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block title %}Student Login{% endblock %}
+{% block meta_description %}Secure login for Liberal Arts students to access timetable and academic resources.{% endblock %}
+{% set breadcrumbs = [('Student Login', none)] %}
+
+{% block content %}
+
+<div class="page-header">
+  <div class="container">
+    <h1>Student Login</h1>
+    <p>Login to access the Liberal Arts student timetable and resources.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+
+
+<div class="contact-form-wrap" style="max-width:450px;margin:auto;">
+
+  <form method="POST" action="{{ url_for('student_login') }}">
+
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+    <div class="form-group">
+      <label for="username">Student Username</label>
+      <input
+        type="text"
+        id="username"
+        name="username"
+        required
+        placeholder="Enter your student username"
+      >
+    </div>
+
+    <div class="form-group">
+      <label for="password">Password</label>
+      <input
+        type="password"
+        id="password"
+        name="password"
+        required
+        placeholder="Enter your password"
+      >
+    </div>
+
+    <button type="submit" class="btn btn-primary" style="width:100%;">
+      Login
+    </button>
+
+  </form>
+
+  <p style="margin-top:20px;text-align:center;font-size:0.9rem;">
+    Only Liberal Arts students can access the timetable page.
+  </p>
+
+</div>
+
+
+  </div>
+</section>
+
+{% endblock %}

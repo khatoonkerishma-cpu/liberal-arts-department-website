@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{% block title %}Contact{% endblock %}
+{% block meta_description %}Contact the Department of Liberal Arts – query form and address.{% endblock %}
+{% set breadcrumbs = [('Contact', none)] %}
+
+{% block content %}
+
+<div class="page-header">
+  <div class="container">
+    <h1>Contact the Department</h1>
+    <p>Send a query or request using the form below. We will get back to you as soon as possible.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+
+    <div class="contact-form-wrap">
+
+      <form action="{{ url_for('contact') }}" method="post">
+
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+        <div class="form-group">
+          <label for="name">Name *</label>
+          <input type="text" id="name" name="name" required placeholder="Your name">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email *</label>
+          <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Subject *</label>
+          <input type="text" id="subject" name="subject" required placeholder="Brief subject of your query">
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message *</label>
+          <textarea id="message" name="message" required placeholder="Your message or request…"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;">
+          Send message
+        </button>
+
+      </form>
+
+    </div>
+
+
+    <div style="max-width: 600px; margin: var(--space-2xl) auto 0; text-align: center;">
+
+      <h2 class="section-heading" style="font-size: 1.3rem;">Department Address</h2>
+
+      <p>
+        Department of Liberal Arts<br>
+        CHRIST (Deemed to be University)<br>
+        Bannerghatta Road Campus<br>
+        Bengaluru – 560 076
+      </p>
+
+      <p style="margin-top:20px;">
+        <strong>Phone:</strong> +91 80 4012 9100
+      </p>
+
+      <p>
+        <strong>Email:</strong> liberalarts@christuniversity.in
+      </p>
+
+      <p>
+        <strong>Office Hours:</strong> Monday – Friday | 9:00 AM – 5:00 PM
+      </p>
+
+      <p style="margin-top:30px;">
+        <a href="{{ url_for('faq') }}" class="btn btn-outline">
+          View FAQ
+        </a>
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,289 @@
+{% extends "base.html" %}
+
+{% block title %}Opportunities{% endblock %}
+
+{% block meta_description %}
+Internships, careers, higher education and alumni – Department of Liberal Arts.
+{% endblock %}
+
+{% set breadcrumbs = [('Opportunities', none)] %}
+
+{% block content %}
+
+<div class="page-header">
+  <div class="container">
+    <h1>Opportunities & Career Pathways</h1>
+    <p>Internships, global exchange programmes, higher education and alumni success stories.</p>
+  </div>
+</div>
+
+<section class="section section-alt">
+
+<div class="container">
+
+<h2 class="section-heading">Student Exchange Programs</h2>
+
+<p class="section-intro">
+The Department of Liberal Arts promotes international exposure and academic collaboration
+through student exchange programmes with leading global universities.
+These initiatives allow students to experience diverse academic environments,
+engage in collaborative research and develop global perspectives.
+</p>
+
+<div class="card-grid">
+
+<!-- SNU -->
+
+<div class="card">
+
+<img src="{{ url_for('static', filename='images/snu.jpg') }}"
+alt="Seoul National University Exchange"
+style="width:100%; height:220px; object-fit:cover; border-radius:8px 8px 0 0;">
+
+<div class="card-body">
+
+<h3>SNU – Seoul National University</h3>
+
+<p>
+The <strong>SNU x CU Exchange Programme</strong> is a collaborative academic
+initiative between Seoul National University and CHRIST (Deemed to be University).
+Students engage in research discussions, academic seminars and cultural immersion
+activities focused on Indo-Korean academic collaboration.
+</p>
+
+</div>
+
+</div>
+
+<!-- AUC -->
+
+<div class="card">
+
+<img src="{{ url_for('static', filename='images/auc.jpg') }}"
+alt="American University in Cairo Exchange"
+style="width:100%; height:220px; object-fit:cover; border-radius:8px 8px 0 0;">
+
+<div class="card-body">
+
+<h3>AUC – The American University in Cairo</h3>
+
+<p>
+The exchange partnership with <strong>The American University in Cairo (AUC)</strong>
+provides students with an opportunity to study at one of the leading liberal arts
+institutions in the Middle East while gaining exposure to international academic perspectives.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="container">
+
+<h2 class="section-heading">Internships & Research</h2>
+
+<p class="section-intro">
+Students are encouraged to gain real-world experience through internships
+and research collaborations with NGOs, research institutes, media organisations,
+think tanks and corporate institutions.
+</p>
+
+<div class="card-grid">
+
+<div class="card">
+<div class="card-icon">🏢</div>
+<h3>NGOs & Development</h3>
+<p>
+Work on community outreach, social development programmes,
+policy documentation and grassroots initiatives.
+</p>
+</div>
+
+<div class="card">
+<div class="card-icon">📰</div>
+<h3>Media & Publishing</h3>
+<p>
+Opportunities in journalism, digital media, editorial writing,
+content creation and publishing.
+</p>
+</div>
+
+<div class="card">
+<div class="card-icon">🔬</div>
+<h3>Research Institutes</h3>
+<p>
+Assist in academic research, policy analysis,
+fieldwork and interdisciplinary research projects.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section section-alt">
+
+<div class="container">
+
+<h2 class="section-heading">Higher Education Pathways</h2>
+
+<p class="section-intro">
+Graduates from the Liberal Arts programme pursue postgraduate studies
+across India and internationally in diverse disciplines within humanities,
+social sciences, policy studies and interdisciplinary programmes.
+</p>
+
+<ul style="max-width:640px; margin:0 auto; line-height:2;">
+
+<li>MA / MSc in Political Science, History, Economics, Media Studies and Sociology</li>
+
+<li>Public Policy, Development Studies and International Relations</li>
+
+<li>Law (LLB / LLM) and Business Administration (MBA)</li>
+
+<li>MPhil and PhD programmes in Humanities and Social Sciences</li>
+
+<li>Leading universities in India such as JNU, TISS, DU and HCU</li>
+
+<li>Global universities across the USA, UK, Europe and Asia</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="container">
+
+<h2 class="section-heading">Career Options</h2>
+
+<p class="section-intro">
+The Liberal Arts programme develops strong analytical, communication
+and research skills that open diverse professional career pathways.
+</p>
+
+<ul style="max-width:640px; margin:0 auto; line-height:2;">
+
+<li>Public Policy and Government Services</li>
+
+<li>Journalism, Media and Publishing</li>
+
+<li>Corporate Communications and Human Resources</li>
+
+<li>Research and Think Tanks</li>
+
+<li>International Organisations and NGOs</li>
+
+<li>Civil Services and Public Administration</li>
+
+<li>Teaching and Academia</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section class="section section-alt">
+
+<div class="container">
+
+<h2 class="section-heading">Alumni Highlights</h2>
+
+<p class="section-intro">
+Our alumni continue to achieve success across academia,
+global universities, corporate organisations and media industries.
+</p>
+
+<div class="card-grid">
+
+<!-- Deepshikha -->
+
+<div class="card">
+
+<img src="{{ url_for('static', filename='images/deepshikha.jpg') }}"
+alt="Deepshikha Banerjee"
+style="width:100%; height:230px; object-fit:cover; border-radius:8px 8px 0 0;">
+
+<div class="card-body">
+
+<h3>Deepshikha Banerjee</h3>
+
+<p><strong>Batch of 2025</strong></p>
+
+<p>
+Currently pursuing <strong>MA Public Policy</strong> at the
+<strong>National University of Singapore</strong>,
+one of Asia's leading universities in public policy and governance.
+</p>
+
+</div>
+
+</div>
+
+<!-- Bhavya -->
+
+<div class="card">
+
+<img src="{{ url_for('static', filename='images/bhavya.jpg') }}"
+alt="Bhavya Gulati"
+style="width:100%; height:230px; object-fit:cover; border-radius:8px 8px 0 0;">
+
+<div class="card-body">
+
+<h3>Bhavya Gulati</h3>
+
+<p><strong>Batch of 2024</strong></p>
+
+<p>
+Working at <strong>Accenture</strong> as a
+<strong>People Advisor Analyst</strong>,
+contributing to global organisational strategy.
+</p>
+
+</div>
+
+</div>
+
+<!-- Mathirakshana -->
+
+<div class="card">
+
+<img src="{{ url_for('static', filename='images/mathirakshana.jpg') }}"
+alt="Mathirakshana K"
+style="width:100%; height:230px; object-fit:cover; border-radius:8px 8px 0 0;">
+
+<div class="card-body">
+
+<h3>Mathirakshana K</h3>
+
+<p><strong>Batch of 2025</strong></p>
+
+<p>
+Working at <strong>Augnito</strong> as a
+<strong>Content Writer</strong>,
+contributing to digital communication and content strategy.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+{% endblock %}

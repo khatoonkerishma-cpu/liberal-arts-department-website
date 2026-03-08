@@ -1,0 +1,201 @@
+{% extends "base.html" %}
+
+{% block title %}Placements{% endblock %}
+
+{% block meta_description %}
+Career development and placements – Department of Liberal Arts, CHRIST (Deemed to be University).
+{% endblock %}
+
+{% set breadcrumbs = [('Placements', none)] %}
+
+{% block content %}
+
+<div class="page-header">
+<div class="container">
+<h1>Placements & Career Development</h1>
+<p>
+The Department of Liberal Arts prepares students for diverse professional
+careers through interdisciplinary learning, critical thinking and
+strong communication skills.
+</p>
+</div>
+</div>
+
+<section class="section section-alt">
+
+<div class="container">
+
+<h2 class="section-heading">Career Development</h2>
+
+<p class="section-intro">
+Students from the Department of Liberal Arts pursue opportunities across
+corporate organisations, global universities, research institutions
+and public policy sectors. The programme equips students with strong
+analytical abilities, research skills and leadership qualities that
+prepare them for professional success.
+</p>
+
+<div class="card-grid">
+
+<!-- Aishwarya -->
+
+<div class="card">
+
+<img src="{{ url_for('static', filename='images/aishwarya.jpg') }}"
+alt="Aishwarya Sabnis"
+style="width:100%; height:230px; object-fit:cover; border-radius:8px 8px 0 0;">
+
+<div class="card-body">
+
+<h3>Aishwarya Sabnis</h3>
+
+<p><strong>Batch of 2026</strong></p>
+
+<p>
+Placed at <strong>EY Global Delivery Services</strong> as a
+<strong>Tax Analyst</strong>, contributing to global tax advisory,
+financial compliance and international taxation projects.
+</p>
+
+</div>
+
+</div>
+
+<!-- Lakshita -->
+
+<div class="card">
+
+<img src="{{ url_for('static', filename='images/lakshita.jpg') }}"
+alt="Lakshita Gajendrababu"
+style="width:100%; height:230px; object-fit:cover; border-radius:8px 8px 0 0;">
+
+<div class="card-body">
+
+<h3>Lakshita Gajendrababu</h3>
+
+<p><strong>Batch of 2026</strong></p>
+
+<p>
+Has secured a <strong>Master of Marketing</strong> at
+<strong>Macquarie University, Australia</strong>,
+developing expertise in global marketing strategy
+and international business.
+</p>
+
+</div>
+
+</div>
+
+<!-- Khooshi -->
+
+<div class="card">
+
+<img src="{{ url_for('static', filename='images/khooshi.jpg') }}"
+alt="Khooshi Jajoo"
+style="width:100%; height:230px; object-fit:cover; border-radius:8px 8px 0 0;">
+
+<div class="card-body">
+
+<h3>Khooshi Jajoo</h3>
+
+<p><strong>Batch of 2025</strong></p>
+
+<p>
+Placed at <strong>Accenture</strong> as a
+<strong>Human Resources Analyst</strong>,
+supporting talent management and organisational
+development initiatives.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="container">
+
+<h2 class="section-heading">Career Pathways</h2>
+
+<p class="section-intro">
+Graduates from the Liberal Arts programme pursue careers across a
+wide range of industries that value interdisciplinary knowledge,
+critical thinking and communication skills.
+</p>
+
+<ul style="max-width:640px; margin:0 auto; line-height:2;">
+
+<li>Corporate consulting and business strategy</li>
+
+<li>Human resources and organisational development</li>
+
+<li>Public policy and government services</li>
+
+<li>Media, journalism and digital communication</li>
+
+<li>Research organisations and think tanks</li>
+
+<li>International organisations and NGOs</li>
+
+<li>Higher education and academia</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section class="section section-alt">
+
+<div class="container">
+
+<h2 class="section-heading">Industry Exposure</h2>
+
+<p class="section-intro">
+Students benefit from workshops, internships, guest lectures and
+industry interactions that help them develop professional skills
+and gain real-world experience before graduation.
+</p>
+
+<div class="card-grid">
+
+<div class="card" style="pointer-events:none;">
+<div class="card-icon">🎓</div>
+<h3>Skill Development</h3>
+<p>
+Workshops on communication, research writing,
+critical analysis and professional presentation.
+</p>
+</div>
+
+<div class="card" style="pointer-events:none;">
+<div class="card-icon">💼</div>
+<h3>Internships</h3>
+<p>
+Opportunities to intern with NGOs, research organisations,
+media houses and corporate institutions.
+</p>
+</div>
+
+<div class="card" style="pointer-events:none;">
+<div class="card-icon">🌍</div>
+<h3>Global Exposure</h3>
+<p>
+Students gain international perspectives through
+academic collaborations, conferences and exchange programmes.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+{% endblock %}

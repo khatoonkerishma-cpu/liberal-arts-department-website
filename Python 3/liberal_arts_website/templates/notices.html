@@ -1,0 +1,215 @@
+{% extends "base.html" %}
+
+{% block title %}Notices & Announcements{% endblock %}
+
+{% block content %}
+
+<div class="page-header">
+  <div class="container">
+    <h1>Notices & Announcements</h1>
+    <p>Department notices, exam schedules, deadlines and events.</p>
+  </div>
+</div>
+
+<section class="section">
+
+<div class="container">
+
+<!-- FILTER + SEARCH -->
+
+<div class="notice-controls" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; margin-bottom:30px; gap:10px;">
+
+<div class="filters">
+
+<strong>Filter:</strong>
+
+<button class="btn btn-outline filter-btn" data-filter="All">All</button>
+<button class="btn btn-outline filter-btn" data-filter="General">General</button>
+<button class="btn btn-outline filter-btn" data-filter="Exam">Exam</button>
+<button class="btn btn-outline filter-btn" data-filter="Event">Event</button>
+<button class="btn btn-outline filter-btn" data-filter="Circular">Circular</button>
+
+</div>
+
+<div class="search-box">
+
+<input 
+type="text" 
+id="noticeSearch"
+placeholder="Search notices..."
+style="padding:8px; width:200px; border-radius:4px; border:1px solid #ccc;"
+>
+
+<button onclick="searchNotices()" class="btn btn-primary">
+Search
+</button>
+
+</div>
+
+</div>
+
+
+<!-- NOTICES -->
+
+<div id="noticesContainer">
+
+<!-- NOTICE 1 -->
+
+<div class="notice-card" data-category="Exam" style="padding:20px; margin-bottom:20px; border:1px solid #ddd; border-radius:8px; background:white;">
+
+<span style="color:red; font-weight:bold;">📌 Pinned</span>
+
+<h3>Semester End Examination Schedule – Even Semester</h3>
+
+<div style="margin:10px 0; font-size:14px; color:#666;">
+
+<span style="background:#eee; padding:4px 8px; border-radius:4px;">
+Exam
+</span>
+
+&nbsp;
+
+<time>16 March 2026</time>
+
+</div>
+
+<p>
+The semester end examinations will begin from 16 March. Students are advised to check the timetable and prepare accordingly.
+</p>
+
+</div>
+
+
+<!-- NOTICE 2 -->
+
+<div class="notice-card" data-category="Event" style="padding:20px; margin-bottom:20px; border:1px solid #ddd; border-radius:8px; background:white;">
+
+<h3>Guest Lecture on Political Philosophy</h3>
+
+<div style="margin:10px 0; font-size:14px; color:#666;">
+
+<span style="background:#eee; padding:4px 8px; border-radius:4px;">
+Event
+</span>
+
+&nbsp;
+
+<time>12 March 2026</time>
+
+</div>
+
+<p>
+The department invites students to attend a guest lecture by Prof. Arvind Sharma on modern political philosophy.
+</p>
+
+</div>
+
+
+<!-- NOTICE 3 -->
+
+<div class="notice-card" data-category="Circular" style="padding:20px; margin-bottom:20px; border:1px solid #ddd; border-radius:8px; background:white;">
+
+<h3>Library Hours Extended During Examination Week</h3>
+
+<div style="margin:10px 0; font-size:14px; color:#666;">
+
+<span style="background:#eee; padding:4px 8px; border-radius:4px;">
+Circular
+</span>
+
+&nbsp;
+
+<time>10 March 2026</time>
+
+</div>
+
+<p>
+The university library will remain open until 8:00 PM during the examination preparation week.
+</p>
+
+</div>
+
+
+<!-- NOTICE 4 -->
+
+<div class="notice-card" data-category="General" style="padding:20px; margin-bottom:20px; border:1px solid #ddd; border-radius:8px; background:white;">
+
+<h3>Research Proposal Submission Deadline</h3>
+
+<div style="margin:10px 0; font-size:14px; color:#666;">
+
+<span style="background:#eee; padding:4px 8px; border-radius:4px;">
+General
+</span>
+
+&nbsp;
+
+<time>25 March 2026</time>
+
+</div>
+
+<p>
+Final year students must submit their research proposals by 25 March. Late submissions will not be accepted.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- JAVASCRIPT FILTER + SEARCH -->
+
+<script>
+
+const buttons = document.querySelectorAll(".filter-btn");
+const notices = document.querySelectorAll(".notice-card");
+
+buttons.forEach(button => {
+
+button.addEventListener("click", () => {
+
+const filter = button.getAttribute("data-filter");
+
+notices.forEach(notice => {
+
+const category = notice.getAttribute("data-category");
+
+if(filter === "All" || category === filter){
+notice.style.display = "block";
+}else{
+notice.style.display = "none";
+}
+
+});
+
+});
+
+});
+
+
+function searchNotices(){
+
+const input = document.getElementById("noticeSearch").value.toLowerCase();
+
+notices.forEach(notice => {
+
+const text = notice.innerText.toLowerCase();
+
+if(text.includes(input)){
+notice.style.display = "block";
+}else{
+notice.style.display = "none";
+}
+
+});
+
+}
+
+</script>
+
+{% endblock %}

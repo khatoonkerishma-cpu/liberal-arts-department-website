@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block title %}Search Results{% endblock %}
+
+{% block content %}
+
+<div class="page-header">
+  <div class="container">
+    <h1>Search Results</h1>
+    <p>Results for "<strong>{{ query }}</strong>"</p>
+  </div>
+</div>
+
+<section class="section">
+
+<div class="container">
+
+{% if error %}
+
+<div style="text-align:center; margin-top:40px;">
+
+<h3>No matching page found</h3>
+
+<p>
+Please search one of the following sections:
+</p>
+
+<ul style="list-style:none; padding:0; font-size:18px; line-height:2;">
+<li>Home</li>
+<li>Academics</li>
+<li>Activities</li>
+<li>Faculty</li>
+<li>Opportunities</li>
+<li>Notices</li>
+<li>FAQ</li>
+<li>Contact</li>
+<li>Admissions</li>
+<li>Placements</li>
+<li>Counselling</li>
+<li>Hostel</li>
+<li>Student Login</li>
+</ul>
+
+<a href="{{ url_for('index') }}" class="btn btn-primary">
+Return to Home
+</a>
+
+</div>
+
+{% endif %}
+
+</div>
+
+</section>
+
+{% endblock %}

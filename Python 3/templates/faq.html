@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+{% block title %}FAQ{% endblock %}
+{% block meta_description %}Frequently asked questions – Department of Liberal Arts.{% endblock %}
+{% set breadcrumbs = [('FAQ', none)] %}
+
+{% block content %}
+
+<div class="page-header">
+  <div class="container">
+    <h1>Frequently Asked Questions</h1>
+    <p>Quick answers to common queries from students and visitors.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+
+
+{% if faqs %}
+
+<dl class="faq-list">
+
+  {% for faq in faqs %}
+
+  <div class="faq-item">
+    <details>
+      <summary>{{ faq.question }}</summary>
+      <div class="answer">
+        {{ faq.answer }}
+      </div>
+    </details>
+  </div>
+
+  {% endfor %}
+
+</dl>
+
+{% else %}
+
+<dl class="faq-list">
+
+  <div class="faq-item">
+    <details>
+      <summary>What programs does the Department of Liberal Arts offer?</summary>
+      <div class="answer">
+        The department offers a BA (Honours) in Liberal Arts with specializations in Political Science,
+        History and Heritage Studies, Business and Management, Economics, Media and Communication,
+        Psychology, and English and Heritage Studies.
+      </div>
+    </details>
+  </div>
+
+  <div class="faq-item">
+    <details>
+      <summary>What career opportunities are available after studying Liberal Arts?</summary>
+      <div class="answer">
+        Graduates pursue careers in public policy, journalism, research, academia, civil services,
+        international relations, media, NGOs, corporate strategy, and higher education.
+      </div>
+    </details>
+  </div>
+
+  <div class="faq-item">
+    <details>
+      <summary>Are internships part of the Liberal Arts program?</summary>
+      <div class="answer">
+        Yes. Students are encouraged to undertake internships with research institutions,
+        NGOs, think tanks, media organizations, and government agencies.
+      </div>
+    </details>
+  </div>
+
+  <div class="faq-item">
+    <details>
+      <summary>Does the department organize academic events?</summary>
+      <div class="answer">
+        Yes. The department regularly organizes conferences, guest lectures, workshops,
+        debates, and cultural festivals such as LIBERNUM and NAVARASA.
+      </div>
+    </details>
+  </div>
+
+  <div class="faq-item">
+    <details>
+      <summary>How can I contact the department for further information?</summary>
+      <div class="answer">
+        You can use the contact form available on the Contact page or visit the department
+        at CHRIST (Deemed to be University), Bannerghatta Road Campus, Bengaluru.
+      </div>
+    </details>
+  </div>
+
+</dl>
+
+{% endif %}
+
+<p style="text-align:center; margin-top: var(--space-xl);">
+  <a href="{{ url_for('contact') }}" class="btn btn-primary">
+    Contact the Department
+  </a>
+</p>
+
+
+  </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,153 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Department of Liberal Arts</h1>
+
+<p>
+Welcome to the Department of Liberal Arts at CHRIST (Deemed to be University),  
+Bannerghatta Road Campus. Explore academics, faculty, opportunities, and student resources.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- VISION & MISSION -->
+
+<section class="section section-alt">
+
+<div class="container">
+
+<h2 class="section-heading">Vision & Mission</h2>
+
+<div class="card-grid">
+
+<div class="card">
+<h3>Vision</h3>
+
+<p>
+To cultivate intellectually curious and socially responsible individuals
+who engage critically with history, culture, politics and contemporary
+global challenges through interdisciplinary learning.
+</p>
+
+</div>
+
+
+<div class="card">
+<h3>Mission</h3>
+
+<p>
+The Department of Liberal Arts aims to provide a holistic education
+that encourages analytical thinking, ethical responsibility,
+creative expression and meaningful engagement with society.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- HOD MESSAGE -->
+
+<section class="section">
+
+<div class="container">
+
+<h2 class="section-heading">Message from the Head of Department</h2>
+
+<div class="hod-section">
+
+<img
+src="{{ url_for('static', filename='images/drprerana.jpeg') }}"
+alt="Dr Prerana Srimaal"
+class="hod-photo">
+
+<div class="hod-text">
+
+<h3>Dr. Prerana Srimaal</h3>
+
+<p class="hod-designation">
+Professor – History and Material Culture Studies<br>
+Head of the Department of Liberal Arts
+</p>
+
+<p>
+Welcome to the Department of Liberal Arts at CHRIST (Deemed to be University).
+Our program fosters intellectual curiosity, interdisciplinary exploration and
+critical engagement with society. Through dialogue, research and creative
+expression, we encourage students to think deeply about history, politics,
+culture and global issues.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- LATEST NOTICES -->
+
+<section class="section section-alt">
+
+<div class="container">
+
+<h2 class="section-heading">Latest Notices</h2>
+
+{% if notices %}
+
+<ul class="notices-list">
+
+{% for notice in notices[:5] %}
+
+<li class="notice-item">
+
+<h3>{{ notice.title }}</h3>
+
+<p class="notice-meta">
+{{ notice.published_at.strftime('%d %B %Y') }}
+</p>
+
+<p class="content">
+{{ notice.content[:150] }}...
+</p>
+
+</li>
+
+{% endfor %}
+
+</ul>
+
+{% else %}
+
+<p>No notices available.</p>
+
+{% endif %}
+
+</div>
+
+</section>
+
+
+{% endblock %}

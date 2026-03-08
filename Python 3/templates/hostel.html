@@ -1,0 +1,102 @@
+{% extends "base.html" %}
+
+{% block title %}Hostel Facilities{% endblock %}
+{% block meta_description %}Hostel facilities for students at CHRIST (Deemed to be University), Bannerghatta Road Campus.{% endblock %}
+{% set breadcrumbs = [('Hostel Facilities', none)] %}
+
+{% block content %}
+
+<div class="page-header">
+  <div class="container">
+    <h1>Hostel Facilities</h1>
+    <p>Comfortable and secure residential facilities for students.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+
+
+<h2 class="section-heading">Student Accommodation</h2>
+
+<p class="section-intro">
+  CHRIST (Deemed to be University) provides well-maintained hostel
+  facilities for students. The hostels offer a safe, supportive and
+  disciplined residential environment that encourages academic focus
+  and community living.
+</p>
+
+
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+
+
+<h2 class="section-heading">Girls Hostel</h2>
+
+<ul style="max-width:650px;margin:0 auto;line-height:2;">
+  <li>Secure residential accommodation</li>
+  <li>24/7 security and surveillance</li>
+  <li>Study halls and reading spaces</li>
+  <li>Dining facilities with nutritious meals</li>
+  <li>Wi-Fi and internet access</li>
+  <li>Common recreation areas</li>
+</ul>
+
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+
+
+<h2 class="section-heading">Boys Hostel</h2>
+
+<ul style="max-width:650px;margin:0 auto;line-height:2;">
+  <li>Comfortable furnished rooms</li>
+  <li>24-hour security and supervision</li>
+  <li>Dining hall with hygienic meals</li>
+  <li>Sports and recreation facilities</li>
+  <li>High-speed Wi-Fi access</li>
+  <li>Common study areas</li>
+</ul>
+
+
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+
+
+<h2 class="section-heading">Hostel Rules & Support</h2>
+
+<p class="section-intro">
+  Hostel residents are expected to follow university guidelines
+  regarding discipline, attendance and safety. Wardens and
+  residential staff ensure that students receive support and
+  guidance while living on campus.
+</p>
+
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+
+
+<p style="text-align:center;">
+  <a href="{{ url_for('contact') }}" class="btn btn-primary">
+    Contact the Department for Hostel Information
+  </a>
+</p>
+
+
+  </div>
+</section>
+
+{% endblock %}

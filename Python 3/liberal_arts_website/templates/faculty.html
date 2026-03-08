@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+
+{% block title %}Faculty{% endblock %}
+
+{% block content %}
+
+<div class="page-header">
+  <div class="container">
+    <h1>Faculty Members</h1>
+    <p>Department of Liberal Arts</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+
+    <div class="card-grid">
+
+      <div class="card" style="text-align:center;">
+        <img src="{{ url_for('static', filename='images/dr_prerana.jpeg') }}" alt="Dr Prerana Srimaal" style="width:160px;height:160px;border-radius:50%;object-fit:cover;margin:auto;">
+        <h3>Dr. Prerana Srimaal</h3>
+        <p><strong>Professor & Head of Department</strong></p>
+        <p>Specialization in History and Material Culture Studies.</p>
+      </div>
+
+      <div class="card" style="text-align:center;">
+        <img src="{{ url_for('static', filename='images/dina.jpg') }}" alt="Mr Laldinpuia Hmar" style="width:160px;height:160px;border-radius:50%;object-fit:cover;margin:auto;">
+        <h3>Mr. Laldinpuia Hmar</h3>
+        <p><strong>Faculty – Artificial Intelligence</strong></p>
+        <p>Data Engineer at Lush AI Tech and faculty member for AI courses at CHRIST University.</p>
+      </div>
+
+      <div class="card" style="text-align:center;">
+        <img src="{{ url_for('static', filename='images/dr_emmy.jpeg') }}" alt="Dr Embassy Lawbei" style="width:160px;height:160px;border-radius:50%;object-fit:cover;margin:auto;">
+        <h3>Dr. Embassy Lawbei</h3>
+        <p><strong>Professor</strong></p>
+        <p>Specialization in Media and Communication.</p>
+      </div>
+
+      <div class="card" style="text-align:center;">
+        <img src="{{ url_for('static', filename='images/dr_priscilla.jpeg') }}" alt="Dr Priscilla Rozario" style="width:160px;height:160px;border-radius:50%;object-fit:cover;margin:auto;">
+        <h3>Dr. Priscilla N Rozario</h3>
+        <p><strong>Professor</strong></p>
+        <p>Specialization in Historical Studies and Political Science.</p>
+      </div>
+
+      <div class="card" style="text-align:center;">
+        <img src="{{ url_for('static', filename='images/dr_aditi.jpg') }}" alt="Dr Aditi Bharatiya" style="width:160px;height:160px;border-radius:50%;object-fit:cover;margin:auto;">
+        <h3>Dr. Aditi Bharatiya</h3>
+        <p><strong>Professor</strong></p>
+        <p>Specialization in Psychology.</p>
+      </div>
+
+      <div class="card" style="text-align:center;">
+        <img src="{{ url_for('static', filename='images/dr_namrata.jpg') }}" alt="Dr Namrata Borkotoky" style="width:160px;height:160px;border-radius:50%;object-fit:cover;margin:auto;">
+        <h3>Dr. Namrata Borkotoky</h3>
+        <p><strong>Professor</strong></p>
+        <p>Specialization in Environmental History and Political Science.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+{% endblock %}

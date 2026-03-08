@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="timetable-container">
+
+<h2 class="page-title">Department Timetable</h2>
+
+<div class="timetable-card">
+
+<h3>Semester 1 Timetable</h3>
+
+<img src="{{ url_for('static', filename='images/timetable_sem1.jpeg') }}" 
+class="timetable-image">
+
+</div>
+
+<div class="timetable-card">
+
+<h3>Semester 2 Timetable</h3>
+
+<img src="{{ url_for('static', filename='images/timetable_sem2.jpeg') }}" 
+class="timetable-image">
+
+</div>
+
+</div>
+
+{% endblock %}
